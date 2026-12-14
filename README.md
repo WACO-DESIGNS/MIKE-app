@@ -6,10 +6,12 @@
 
 | MIKE for Windows | MIKE: Library for Android |
 |:---:|:---:|
-| **[Download for Windows (.exe)](https://github.com/WACO-DESIGNS/MIKE-app/releases/latest/download/MIKE-Windows-x64.exe)** | **[Download for Android (.apk)](https://github.com/WACO-DESIGNS/MIKE-app/releases)** |
+| **[Download for Windows (.exe)](https://github.com/WACO-DESIGNS/MIKE-app/releases/latest/download/MIKE-Windows-x64.exe)** | **[Download for Android (.apk)](https://github.com/WACO-DESIGNS/MIKE-app/releases/download/mike-mobile-v1.1.0/MIKE-Mobile-1.1.0-Android.apk)** |
 | <img src="assets/MIKE-QR-Windows.png" alt="QR code for MIKE for Windows" width="220"> | <img src="assets/MIKE-QR-Android.png" alt="QR code for MIKE: Library for Android" width="220"> |
 
-The Windows link always downloads the newest version. Scan a code with your phone to open this page. The first public release is coming soon.
+**MIKE Desktop 3.0.0** · **MIKE: Library 1.1.0** · [All versions and release notes](https://github.com/WACO-DESIGNS/MIKE-app/releases)
+
+The Windows link always downloads the newest version. Scan a code with your phone to open this page.
 
 ## MIKE for Windows
 
@@ -34,7 +36,7 @@ Browse the whole mechanism library on your phone: watch each mechanism move, ope
 
 **Installing:** open the download link on your phone and tap the downloaded file. Android asks once to allow installs from your browser. To update, download and install the new version over the old one.
 
-> If you installed an early test version (1.0.0 or 1.0.1), uninstall it once before installing the first public version. Later versions install over each other normally.
+> If you installed an early test version (1.0.0 or 1.0.1), uninstall it once before installing 1.1.0. Later versions install over each other normally.
 
 ## Help and feedback
 
