@@ -4,13 +4,12 @@
 
 ## Download
 
-| | |
-|---|---|
-| **MIKE for Windows** | [Releases page](https://github.com/WACO-DESIGNS/MIKE-app/releases) |
-| **MIKE: Library for Android** | [Releases page](https://github.com/WACO-DESIGNS/MIKE-app/releases) |
+| MIKE for Windows | MIKE: Library for Android |
+|:---:|:---:|
+| **[Download for Windows (.exe)](https://github.com/WACO-DESIGNS/MIKE-app/releases/latest/download/MIKE-Windows-x64.exe)** | **[Download for Android (.apk)](https://github.com/WACO-DESIGNS/MIKE-app/releases)** |
+| <img src="assets/MIKE-QR-Windows.png" alt="QR code for MIKE for Windows" width="220"> | <img src="assets/MIKE-QR-Android.png" alt="QR code for MIKE: Library for Android" width="220"> |
 
-The first public release is coming soon.
-
+The Windows link always downloads the newest version. Scan a code with your phone to open this page. The first public release is coming soon.
 
 ## MIKE for Windows
 
