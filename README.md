@@ -4,14 +4,15 @@
 
 ## Download
 
-| MIKE for Windows | MIKE: Library for Android |
-|:---:|:---:|
-| **[Download for Windows (.exe)](https://github.com/WACO-DESIGNS/MIKE-app/releases/latest/download/MIKE-Windows-x64.exe)** | **[Download for Android (.apk)](https://github.com/WACO-DESIGNS/MIKE-app/releases/download/mike-mobile-v1.1.0/MIKE-Mobile-1.1.0-Android.apk)** |
-| <img src="assets/MIKE-QR-Windows.png" alt="QR code for MIKE for Windows" width="220"> | <img src="assets/MIKE-QR-Android.png" alt="QR code for MIKE: Library for Android" width="220"> |
+### [⬇ Download MIKE for Windows (.exe)](https://github.com/WACO-DESIGNS/MIKE-app/releases/latest/download/MIKE-Windows-x64.exe)
+
+### [⬇ Download MIKE: Library for Android (.apk)](https://github.com/WACO-DESIGNS/MIKE-app/releases/download/mike-mobile-v1.1.0/MIKE-Mobile-1.1.0-Android.apk)
 
 **MIKE Desktop 3.0.0** · **MIKE: Library 1.1.0** · [All versions and release notes](https://github.com/WACO-DESIGNS/MIKE-app/releases)
 
-The Windows link always downloads the newest version. Scan a code with your phone to open this page.
+<img src="assets/MIKE-QR.png" alt="QR code that opens this page" width="240">
+
+Scan to open this page on your phone.
 
 ## MIKE for Windows
 
