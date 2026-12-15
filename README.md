@@ -6,9 +6,9 @@
 
 ### [⬇ Download MIKE for Windows (.exe)](https://github.com/WACO-DESIGNS/MIKE-app/releases/latest/download/MIKE-Windows-x64.exe)
 
-### [⬇ Download MIKE: Library for Android (.apk)](https://github.com/WACO-DESIGNS/MIKE-app/releases/download/mike-mobile-v1.1.0/MIKE-Mobile-1.1.0-Android.apk)
+### [⬇ Download MIKE: Library for Android (.apk)](https://github.com/WACO-DESIGNS/MIKE-app/releases/download/mike-mobile-v1.1.1/MIKE-Mobile-1.1.1-Android.apk)
 
-**MIKE Desktop 3.0.0** · **MIKE: Library 1.1.0** · [All versions and release notes](https://github.com/WACO-DESIGNS/MIKE-app/releases)
+**MIKE Desktop 3.0.0** · **MIKE: Library 1.1.1** · [All versions and release notes](https://github.com/WACO-DESIGNS/MIKE-app/releases)
 
 <img src="assets/MIKE-QR.png" alt="QR code that opens this page" width="240">
 
